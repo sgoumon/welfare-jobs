@@ -6,6 +6,7 @@
 #          links   – generic static careers page: every link whose text looks like a job title
 #          blocks  – page where each position is a heading followed by text (e.g. ISBE)
 #          bluesky – posts from a Bluesky account (url = the handle)
+#          ashby   – organisations hiring through Ashby (url = board name from jobs.ashbyhq.com/<name>)
 #          sheet   – a Google Sheet (Form responses) published as CSV
 #
 # filter:  false   – keep everything (curated welfare/behaviour lists)
@@ -21,7 +22,7 @@
 # enabled: false   – switched off.
 
 settings:
-  max_age_days_without_deadline: 90
+  max_age_days_without_deadline: 30   # undated adverts are removed this many days after publication (or first seen)
   request_delay_seconds: 1.5
   user_agent: "AWS-Toolbox-JobBoard/1.0 (+https://www.sebastiengoumon.com)"
 
@@ -237,6 +238,7 @@ sources:
     employer: Compassion in World Farming
     filter: role
     trial: true
+    enabled: false   # refused automated access on two runs (26 & 29 Nov 2026)
 
   - name: NC3Rs
     kind: links
@@ -245,6 +247,7 @@ sources:
     employer: NC3Rs
     default_country: United Kingdom
     trial: true
+    enabled: false   # refused automated access on two runs (26 & 29 Nov 2026)
 
   - name: Rethink Priorities
     kind: links
@@ -276,6 +279,7 @@ sources:
     employer: Animal Charity Evaluators
     filter: role
     trial: true
+    enabled: false   # refused automated access on two runs (26 & 29 Nov 2026)
 
   - name: Humane World for Animals (HumanePro)
     kind: links
@@ -300,6 +304,7 @@ sources:
     employer: FiBL
     filter: topic
     trial: true
+    enabled: false   # refused automated access on two runs (26 & 29 Nov 2026)
 
   - name: INRAE
     kind: links
@@ -310,12 +315,11 @@ sources:
     filter: topic
     trial: true
 
-  - name: Welfare Footprint Institute        # public: job links all go to jobs.ashbyhq.com/welfarefootprint/
-    kind: links
-    url: https://welfarefootprint.org/careers
+  - name: Welfare Footprint Institute        # via Ashby's public job-board API (jobs.ashbyhq.com/welfarefootprint)
+    kind: ashby
+    url: welfarefootprint
     home: https://welfarefootprint.org/careers
     employer: Welfare Footprint Institute
-    link_pattern: ashbyhq\.com/welfarefootprint/
     filter: not_ops
 
   - name: Eurogroup for Animals
@@ -335,7 +339,7 @@ sources:
     employer: FOUR PAWS
     link_pattern: /about-us/jobs/
     filter: not_ops
-    trial: true
+    # promoted to the public list (29 Nov 2026): policy and vet roles only, as intended
 
   # ---------------------------------------------------------------- need the exact jobs-page URL
   # Only a homepage was known. Paste the page that lists vacancies, then set enabled: true.
