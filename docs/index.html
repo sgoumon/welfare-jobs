@@ -41,6 +41,9 @@
   .fresh{margin-top:8px;font-size:.88rem;color:var(--muted)}
   .fresh b{color:var(--ink);font-weight:600}
   .stale{margin:12px 0 0;padding:9px 12px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:.9rem}
+  .more{display:block;margin:14px auto 0;padding:9px 18px;border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--accent);font:inherit;cursor:pointer}
+  .more:hover{background:var(--accent-soft)}
+  .more[hidden]{display:none}
   .empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}
   footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
   footer a{color:var(--accent)}
@@ -83,13 +86,14 @@
   </div>
 
   <div class="list" id="list"></div>
+  <button class="more" id="more" type="button" hidden></button>
 
   <footer>
     <p>
       <a class="btn" id="submit" href="#" target="_blank" rel="noopener">Submit a vacancy</a>
     </p>
     <p id="sources"></p>
-    <p>Deadlines are read automatically from each advert and may occasionally be wrong or missing. Listings without a stated deadline are removed 90 days after they first appear. Listings are not endorsed by this site or by the source lists.</p>
+    <p>Deadlines are read automatically from each advert and may occasionally be wrong or missing. Listings without a stated deadline are removed <span id="maxage">30</span> days after they were published (or first appeared here). Listings are not endorsed by this site or by the source lists.</p>
     <p id="updated"></p>
   </footer>
 </div>
@@ -98,6 +102,7 @@
 // ---- Settings you can edit -------------------------------------------------
 const SUBMIT_FORM_URL = "";   // paste your Google Form link here; the button hides while empty
 const SOON_DAYS = 10;         // highlight deadlines within this many days
+const PAGE_SIZE = 20;         // positions shown at first, and added per "Show more" click
 const STALE_DAYS = 3;         // show a warning if the list hasn't refreshed for this many days
 // ---------------------------------------------------------------------------
 
@@ -105,6 +110,7 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
 let JOBS = [];
+let shown = PAGE_SIZE;
 
 const COUNTRY_ALIASES = {"uk":"United Kingdom","u.k.":"United Kingdom","england":"United Kingdom","scotland":"United Kingdom","wales":"United Kingdom",
   "usa":"United States","us":"United States","u.s.":"United States","united states of america":"United States","the netherlands":"Netherlands"};
@@ -138,8 +144,14 @@ function render(){
     ? (a,b) => (b.posted || b.first_seen || "").localeCompare(a.posted || a.first_seen || "")
     : (a,b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
 
-  $("count").textContent = `${rows.length} open position${rows.length === 1 ? "" : "s"}` +
-    (rows.length !== JOBS.length ? ` (of ${JOBS.length})` : "");
+  const total = rows.length;
+  $("count").textContent = `${total} open position${total === 1 ? "" : "s"}` +
+    (total !== JOBS.length ? ` (of ${JOBS.length})` : "") +
+    (total > shown ? ` · showing ${shown}` : "");
+  const left = total - shown;
+  $("more").hidden = left <= 0;
+  $("more").textContent = `Show ${Math.min(PAGE_SIZE, left)} more (${left} remaining)`;
+  rows = rows.slice(0, shown);
 
   $("list").innerHTML = rows.length ? rows.map(j => {
     let dl;
@@ -148,7 +160,9 @@ function render(){
       const when = d === 0 ? "closes today" : d === 1 ? "1 day left" : `${d} days left`;
       dl = `<div class="dl ${d <= SOON_DAYS ? "soon" : ""}"><b>${fmtDate(j.deadline)}</b><small>${when}</small></div>`;
     } else {
-      dl = `<div class="dl none"><b>Deadline not stated</b><small>see advert</small></div>`;
+      const since = j.posted || j.first_seen;
+      const sinceTxt = since ? `listed since ${new Date(since + "T00:00:00").toLocaleDateString("en-GB", {day:"numeric", month:"short"})}` : "see advert";
+      dl = `<div class="dl none"><b>Deadline not stated</b><small>${esc(sinceTxt)}</small></div>`;
     }
     const meta = [j.employer, j.country].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join("");
     const also = (j.also_on || []).length ? ` (also on ${j.also_on.map(esc).join(", ")})` : "";
@@ -183,16 +197,22 @@ async function init(){
     const tz = (new Intl.DateTimeFormat("en-GB", {timeZone:"Europe/Zurich", timeZoneName:"short"})
       .formatToParts(upd).find(x => x.type === "timeZoneName") || {}).value || "CET";
     const ageDays = (Date.now() - upd) / 86400000;
-    const ago = ageDays < 1 ? "today" : ageDays < 2 ? "yesterday" : `${Math.floor(ageDays)} days ago`;
+    // compare calendar days in Zurich time, so 21:48 yesterday reads "yesterday", not "today"
+    const dayKey = d => d.toLocaleDateString("en-CA", {timeZone: "Europe/Zurich"});
+    const dayDiff = Math.round((Date.parse(dayKey(new Date())) - Date.parse(dayKey(upd))) / 86400000);
+    const ago = dayDiff <= 0 ? "today" : dayDiff === 1 ? "yesterday" : `${dayDiff} days ago`;
     $("lastrun").innerHTML = `Last update: <b>${esc(ago)}</b> (${esc(updText)} ${esc(tz)})`;
     $("updated").textContent = `Last updated ${updText} ${tz}.`;
+    if (data.max_age_days) $("maxage").textContent = data.max_age_days;
     if (ageDays > STALE_DAYS){
       $("stale").hidden = false;
       $("stale").textContent = `This list has not been refreshed since ${updText} ${tz}. Some positions may have closed, so please check each advert's deadline.`;
     }
     $("sources").innerHTML = "Sources: " + data.sources.map(s =>
       `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.source)}</a>${s.ok ? "" : " (temporarily unavailable)"}`).join(" · ");
-    ["q","type","country","source","dated","sort"].forEach(id => $(id).addEventListener("input", render));
+    // any change to search/filters/sort starts again from the first page
+    ["q","type","country","source","dated","sort"].forEach(id => $(id).addEventListener("input", () => { shown = PAGE_SIZE; render(); }));
+    $("more").addEventListener("click", () => { shown += PAGE_SIZE; render(); });
     render();
   }catch(e){
     $("count").textContent = "";
