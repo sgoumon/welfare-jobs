@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T06:09+00:00",
+ "updated": "2026-11-29T06:07+00:00",
  "count": 89,
  "sources": [
   {
@@ -10,14 +10,14 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": true,
-   "count": 33,
+   "ok": false,
+   "count": 31,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": true,
-   "count": 34,
+   "ok": false,
+   "count": 33,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
@@ -1293,9 +1293,7 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [
-    "AWRN PhDs"
-   ],
+   "also_on": [],
    "first_seen": "2026-11-27"
   }
  ]

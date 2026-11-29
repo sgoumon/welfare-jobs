@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T06:09+00:00",
+ "updated": "2026-11-29T06:07+00:00",
  "count": 4,
  "sources": [
   {
    "source": "UFAW",
-   "ok": false,
+   "ok": true,
    "count": 0,
    "url": "https://ufaw.org.uk/"
   },
