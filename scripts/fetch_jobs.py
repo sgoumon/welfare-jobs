@@ -377,6 +377,13 @@ def parse_links(src: dict, previous: dict) -> list[dict]:
             continue
         href = urljoin(page, el["href"])
         text = clean(el.get_text(" "))
+        # card-style links wrap a heading + description: the heading is the job title
+        inner_h = el.find(["h1", "h2", "h3", "h4", "h5", "h6", "strong"])
+        if inner_h and clean(inner_h.get_text(" ")):
+            text = clean(inner_h.get_text(" "))
+        elif not text:      # image-only link: take the heading of the card it sits in
+            card_h = (el.find_parent(["li", "article", "div"]) or el).find(["h2", "h3", "h4", "h5"])
+            text = clean(card_h.get_text(" ")) if card_h else ""
         if (not href.startswith("http") or norm_url(href) == norm_url(page) or href in seen
                 or not (12 <= len(text) <= 200) or NOT_JOB.match(text) or not JOB_WORDS.search(text)):
             continue
@@ -491,8 +498,30 @@ def parse_sheet(src: dict, previous: dict) -> list[dict]:
     return jobs
 
 
+def parse_ashby(src: dict, previous: dict) -> list[dict]:
+    """Organisations hiring through Ashby (jobs.ashbyhq.com/<board>), via Ashby's documented public
+    Job Postings API: GET https://api.ashbyhq.com/posting-api/job-board/<board>. 'url' = the board name."""
+    board = src["url"].rstrip("/").rsplit("/", 1)[-1]
+    data = json.loads(fetch(f"https://api.ashbyhq.com/posting-api/job-board/{board}"))
+    jobs = []
+    for p in data.get("jobs", []):
+        if p.get("isListed") is False:
+            continue
+        title, url = p.get("title", ""), p.get("jobUrl") or p.get("applyUrl")
+        if not title or not url:
+            continue
+        desc = p.get("descriptionPlain") or BeautifulSoup(p.get("descriptionHtml") or "", "html.parser").get_text(" ")
+        posted = parse_date(str(p.get("publishedAt", ""))[:10]) if p.get("publishedAt") else None
+        loc = p.get("location") or ""
+        jobs.append(make_job(src, title, url, employer=src.get("employer", ""),
+                             country=src.get("default_country", "") or ("Remote" if p.get("isRemote") else loc),
+                             deadline=find_deadline(desc), posted=posted, description=desc[:3000]))
+    return jobs
+
+
 PARSERS = {"rss": parse_rss, "isae": parse_isae, "awrn": parse_awrn, "sheet": parse_sheet,
-           "links": parse_links, "blocks": parse_blocks, "bluesky": parse_bluesky}
+           "links": parse_links, "blocks": parse_blocks, "bluesky": parse_bluesky,
+           "ashby": parse_ashby}
 
 
 # --------------------------------------------------------------------------- main
@@ -604,7 +633,7 @@ def main() -> int:
         final.sort(key=lambda j: (j["deadline"] or "9999", j["title"].lower()))
         public = [{k: v for k, v in j.items() if k != "_text"} for j in final]
         payload = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                   "count": len(public), "sources": g["status"], "jobs": public}
+                   "count": len(public), "max_age_days": max_age, "sources": g["status"], "jobs": public}
         log(f"✓ {len(public)} open listings → {g['out'].name}")
         if args.dry_run:
             continue
