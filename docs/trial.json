@@ -1,10 +1,11 @@
 {
- "updated": "2026-11-29T06:07+00:00",
- "count": 4,
+ "updated": "2026-11-30T06:28+00:00",
+ "count": 0,
+ "max_age_days": 30,
  "sources": [
   {
    "source": "UFAW",
-   "ok": true,
+   "ok": false,
    "count": 0,
    "url": "https://ufaw.org.uk/"
   },
@@ -13,18 +14,6 @@
    "ok": true,
    "count": 0,
    "url": "https://jobs.rspca.org.uk/"
-  },
-  {
-   "source": "Compassion in World Farming",
-   "ok": false,
-   "count": 0,
-   "url": "https://www.ciwf.org/careers-at-compassion"
-  },
-  {
-   "source": "NC3Rs",
-   "ok": false,
-   "count": 0,
-   "url": "https://nc3rs.org.uk/about-us/careers"
   },
   {
    "source": "Rethink Priorities",
@@ -45,22 +34,10 @@
    "url": "https://faunalytics.org/culture/"
   },
   {
-   "source": "Animal Charity Evaluators",
-   "ok": false,
-   "count": 0,
-   "url": "https://animalcharityevaluators.org/about/careers/"
-  },
-  {
    "source": "Sinergia Animal",
    "ok": true,
    "count": 0,
    "url": "https://sinergiaanimal.org/careers"
-  },
-  {
-   "source": "FiBL",
-   "ok": false,
-   "count": 0,
-   "url": "https://www.fibl.org/en/jobs"
   },
   {
    "source": "INRAE",
@@ -73,70 +50,7 @@
    "ok": true,
    "count": 0,
    "url": "https://www.eurogroupforanimals.org/who-we-are/jobs"
-  },
-  {
-   "source": "FOUR PAWS",
-   "ok": true,
-   "count": 4,
-   "url": "https://www.four-paws.org/about-us/jobs"
   }
  ],
- "jobs": [
-  {
-   "id": "006cf281c525",
-   "title": "Lobbying and Advocacy Senior Specialist (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-senior-specialist-berlin",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "07824e1eda3f",
-   "title": "Lobbying and Advocacy Specialist (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-specialist-berlin",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "ef64b8a998be",
-   "title": "Senior Veterinarian (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Veterinary",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/senior-veterinarian-cambodia",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "1b15f8e6f8ed",
-   "title": "Veterinarian (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Veterinary",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/veterinarian-south-africa",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  }
- ]
+ "jobs": []
 }

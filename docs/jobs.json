@@ -1,6 +1,7 @@
 {
- "updated": "2026-11-29T06:07+00:00",
- "count": 89,
+ "updated": "2026-11-30T06:28+00:00",
+ "count": 82,
+ "max_age_days": 30,
  "sources": [
   {
    "source": "ISAE",
@@ -10,14 +11,14 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": false,
-   "count": 31,
+   "ok": true,
+   "count": 33,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": false,
-   "count": 33,
+   "ok": true,
+   "count": 34,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
@@ -41,39 +42,17 @@
   {
    "source": "Welfare Footprint Institute",
    "ok": true,
-   "count": 0,
+   "count": 3,
    "url": "https://welfarefootprint.org/careers"
+  },
+  {
+   "source": "FOUR PAWS",
+   "ok": false,
+   "count": 0,
+   "url": "https://www.four-paws.org/about-us/jobs"
   }
  ],
  "jobs": [
-  {
-   "id": "794536e72320",
-   "title": "Research Fellow – Bioinformatics and Data Sciences",
-   "employer": "University of Surrey",
-   "country": "UK",
-   "type": "Postdoc",
-   "deadline": "2026-11-29",
-   "posted": null,
-   "url": "https://jobs.surrey.ac.uk/Vacancy.aspx?ref=053426",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "877b5b0b86dd",
-   "title": "Supporting People and Pets: Food Banks, Food Insecurity, and Wellbeing in Nottingham and Nottinghamshire",
-   "employer": "University of Nottingham",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-11-29",
-   "posted": null,
-   "url": "https://collaboratoryresearchhub.ac.uk/supporting-people-and-petsin-nottingham-and-nottinghamshire/",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "2124823a9958",
    "title": "Conservation Programme Coordinator – Native Species",
@@ -523,6 +502,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "d50e8309409b",
+   "title": "Researcher, Poultry Welfare (one-year fixed-term contract)",
+   "employer": "Welfare Footprint Institute",
+   "country": "Remote",
+   "type": "Scientist / Officer",
+   "deadline": "2027-01-04",
+   "posted": "2026-11-25",
+   "url": "https://jobs.ashbyhq.com/welfarefootprint/58084e3b-78eb-4439-88b5-de4842cd5936",
+   "source": "Welfare Footprint Institute",
+   "source_url": "https://welfarefootprint.org/careers",
+   "also_on": [],
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "42251547f047",
    "title": "Apply social learning theory to understand human–chimpanzee interactions in Uganda",
    "employer": "Durham University and University of Stirling",
@@ -719,21 +712,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "49ecd10e4572",
-   "title": "Cat Behavior and Welfare PhD x2",
-   "employer": "",
-   "country": "USA",
-   "type": "PhD",
-   "deadline": null,
-   "posted": "2026-10-07",
-   "url": "https://www.applied-ethology.org/2PhD_USA.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "4c8c739555d9",
    "title": "Centre for Proper Housing (Switzerland) – PhD on Fattening Bulls",
    "employer": "FSVO",
@@ -916,21 +894,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "0ac36ed32545",
-   "title": "Pain and welfare during the dry-off transition in dairy cows",
-   "employer": "",
-   "country": "USA",
-   "type": "PhD",
-   "deadline": null,
-   "posted": "2026-10-07",
-   "url": "https://www.applied-ethology.org/PhD_USA1.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "4dd24c75cc3f",
    "title": "PhD in Cognition in Wild, Native Bees",
    "employer": "University of California",
@@ -959,21 +922,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "be3c85207a4d",
-   "title": "PhD position on human-horse interactions and equine welfare in applied care and training contexts",
-   "employer": "",
-   "country": "USA",
-   "type": "PhD",
-   "deadline": null,
-   "posted": "2026-10-07",
-   "url": "https://www.applied-ethology.org/PhD_USA.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "289553ec628d",
    "title": "PhD positions: Integrative evolutionary biology of speciation",
    "employer": "",
@@ -984,20 +932,6 @@
    "url": "https://www.animalbehaviorsociety.org/web/news.php?view=918&sort=",
    "source": "Animal Behavior Society",
    "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "53a0c967a7b1",
-   "title": "PhD Student (m/f/d) | Community ecology, stone tool use and social behavior in gracile capuchin monkeys",
-   "employer": "Max Planck Institute of Animal Behavior",
-   "country": "Germany",
-   "type": "PhD",
-   "deadline": null,
-   "posted": "2026-10-23",
-   "url": "https://www.ab.mpg.de/1615698/job_full_offer_27057336",
-   "source": "MPI Animal Behavior",
-   "source_url": "https://www.ab.mpg.de/322153/job-offers",
    "also_on": [],
    "first_seen": "2026-11-26"
   },
@@ -1072,20 +1006,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "f451c08d93cd",
-   "title": "Postdoctoral position (m/f/d) | Oceanic Collective Intelligence",
-   "employer": "Max Planck Institute of Animal Behavior",
-   "country": "Germany",
-   "type": "Postdoc",
-   "deadline": null,
-   "posted": "2026-10-14",
-   "url": "https://www.ab.mpg.de/1582664/job_full_offer_27036430",
-   "source": "MPI Animal Behavior",
-   "source_url": "https://www.ab.mpg.de/322153/job-offers",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "1c9b0a205a70",
    "title": "Postdoctoral position (m/f/d) | The sensory ecology of worm towers",
    "employer": "Max Planck Institute of Animal Behavior",
@@ -1096,21 +1016,6 @@
    "url": "https://www.ab.mpg.de/1618955/job_full_offer_27081385",
    "source": "MPI Animal Behavior",
    "source_url": "https://www.ab.mpg.de/322153/job-offers",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "144f70d89bc5",
-   "title": "Postdoctoral researcher, Canada",
-   "employer": "",
-   "country": "Canada",
-   "type": "Postdoc",
-   "deadline": null,
-   "posted": "2026-10-07",
-   "url": "https://www.applied-ethology.org/Postdoctoral_researcher_Canada.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
    "also_on": [],
    "first_seen": "2026-11-26"
   },
@@ -1293,7 +1198,9 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
+   "also_on": [
+    "AWRN PhDs"
+   ],
    "first_seen": "2026-11-27"
   }
  ]
