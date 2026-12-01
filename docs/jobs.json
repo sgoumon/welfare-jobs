@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T06:28+00:00",
- "count": 82,
+ "updated": "2026-12-01T07:29+00:00",
+ "count": 80,
  "max_age_days": 30,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "AWRN jobs",
    "ok": true,
-   "count": 33,
+   "count": 32,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
@@ -42,115 +42,17 @@
   {
    "source": "Welfare Footprint Institute",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "url": "https://welfarefootprint.org/careers"
   },
   {
    "source": "FOUR PAWS",
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 4,
    "url": "https://www.four-paws.org/about-us/jobs"
   }
  ],
  "jobs": [
-  {
-   "id": "2124823a9958",
-   "title": "Conservation Programme Coordinator – Native Species",
-   "employer": "Twycross Zoo",
-   "country": "UK",
-   "type": "Other",
-   "deadline": "2026-11-30",
-   "posted": null,
-   "url": "https://hr.breathehr.com/recruitment/vacancies/49422?identifier=twycrosszooeastmidlandzoologicalsocietyltd",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "0e5fa4309618",
-   "title": "EASTBIO SRUC Are happy chickens healthier?",
-   "employer": "SRUC",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-11-30",
-   "posted": null,
-   "url": "https://www.findaphd.com/phds/project/eastbio-sruc-are-happy-chickens-healthier/?p201638",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "715075b691c1",
-   "title": "EASTBIO SRUC Beyond the average fish: individual behavioural variation as a predictor of resilience and welfare",
-   "employer": "SRUC",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-11-30",
-   "posted": null,
-   "url": "https://www.findaphd.com/phds/project/eastbio-sruc-beyond-the-average-fish-individual-behavioural-variation-as-a-predictor-of-resilience-and-welfare/?p201631",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "59268f376ff7",
-   "title": "EASTBIO SRUC Developing welfare impact assessments for wild and functionally wild animals",
-   "employer": "SRUC",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-11-30",
-   "posted": null,
-   "url": "https://www.findaphd.com/phds/project/eastbio-sruc-developing-welfare-impact-assessments-for-wild-and-functionally-wild-animals/?p201605",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "e9a45f733d2f",
-   "title": "EASTBIO SRUC PAWS: Preventing Antimicrobial Resistance and Hospital-Acquired Infections with Innovative Diagnostics and Surveillance in Veterinary Practice",
-   "employer": "SRUC",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-11-30",
-   "posted": null,
-   "url": "https://www.findaphd.com/phds/project/eastbio-sruc-paws-preventing-antimicrobial-resistance-and-hospital-acquired-infections-with-innovative-diagnostics-and-surveillance-in-veterinary-practice/?p201610",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "3f8ce68758ad",
-   "title": "EASTBIO SRUC WARM-LIVESTOCK: Welfare and Adipose Research for Managing Livestock Temperature",
-   "employer": "SRUC",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-11-30",
-   "posted": null,
-   "url": "https://www.findaphd.com/phds/project/eastbio-sruc-warm-livestock-welfare-and-adipose-research-for-managing-livestock-temperature/?p201621",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "6c2080e3649e",
-   "title": "Research Assistants",
-   "employer": "Mara Hyena Project",
-   "country": "Kenya",
-   "type": "Other",
-   "deadline": "2026-11-30",
-   "posted": null,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScnfhSwwu6Kbt8W71OJ-X1RoXHLeXb2KVwmkWXZBD5LgoUq8A/viewform",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "bec525708f5d",
    "title": "Clinical Psychology conducting research examining pet caregiver burden and burden transfer to veterinary teams.",
@@ -502,18 +404,20 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "d50e8309409b",
-   "title": "Researcher, Poultry Welfare (one-year fixed-term contract)",
+   "id": "f4793d82bc2f",
+   "title": "Researcher in poultry welfare",
    "employer": "Welfare Footprint Institute",
-   "country": "Remote",
+   "country": "USA",
    "type": "Scientist / Officer",
    "deadline": "2027-01-04",
    "posted": "2026-11-25",
    "url": "https://jobs.ashbyhq.com/welfarefootprint/58084e3b-78eb-4439-88b5-de4842cd5936",
-   "source": "Welfare Footprint Institute",
-   "source_url": "https://welfarefootprint.org/careers",
-   "also_on": [],
-   "first_seen": "2026-11-30"
+   "source": "AWRN jobs",
+   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
+   "also_on": [
+    "Welfare Footprint Institute"
+   ],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "42251547f047",
@@ -570,6 +474,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "2ce3a7761985",
+   "title": "Research Scientist on Pig Welfare",
+   "employer": "Friedrich Loeffler Institute",
+   "country": "Germany",
+   "type": "Scientist / Officer",
+   "deadline": "2027-01-31",
+   "posted": null,
+   "url": "https://www.fli.de/en/career/vacancies/vacancy/research-scientist-m-w-d-in-the-institute-of-animal-welfare-and-animal-husbandry/",
+   "source": "AWRN jobs",
+   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
+   "also_on": [],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "c142744b73e2",
@@ -836,6 +754,34 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "006cf281c525",
+   "title": "Lobbying and Advocacy Senior Specialist (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-senior-specialist-berlin",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "07824e1eda3f",
+   "title": "Lobbying and Advocacy Specialist (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-specialist-berlin",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "352766768dd3",
@@ -1132,6 +1078,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "ef64b8a998be",
+   "title": "Senior Veterinarian (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Veterinary",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/senior-veterinarian-cambodia",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "8714f223c74e",
    "title": "Shrimp Affective Phenotyping Ethologist (and other positions)",
    "employer": "Animal Pain Research Institute",
@@ -1172,6 +1132,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "1b15f8e6f8ed",
+   "title": "Veterinarian (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Veterinary",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/veterinarian-south-africa",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2026-12-01"
   },
   {
    "id": "ca8ece1c405c",
