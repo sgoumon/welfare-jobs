@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T07:29+00:00",
- "count": 80,
+ "updated": "2026-12-02T07:30+00:00",
+ "count": 82,
  "max_age_days": 30,
  "sources": [
   {
@@ -11,32 +11,32 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": true,
-   "count": 32,
+   "ok": false,
+   "count": 30,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": true,
-   "count": 34,
+   "ok": false,
+   "count": 27,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
    "source": "Animal Advocacy Careers",
    "ok": true,
-   "count": 0,
+   "count": 2,
    "url": "https://www.animaladvocacycareers.org/job-board"
   },
   {
    "source": "MPI Animal Behavior",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "url": "https://www.ab.mpg.de/322153/job-offers"
   },
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 17,
+   "count": 18,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -53,62 +53,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "bec525708f5d",
-   "title": "Clinical Psychology conducting research examining pet caregiver burden and burden transfer to veterinary teams.",
-   "employer": "Kent State University",
-   "country": "USA",
-   "type": "PhD",
-   "deadline": "2026-12-01",
-   "posted": null,
-   "url": "https://www.petcaregiverburden.com/single-post/announcing-graduate-assistantship-fall-2027",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "0a42bfbe0e23",
-   "title": "Incentives and Barriers: Patent Law in the Age of the 3Rs",
-   "employer": "King’s College London",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-01",
-   "posted": null,
-   "url": "https://www.jobs.ac.uk/job/DTJ370/phd-studentship-incentives-and-barriers-patent-law-in-the-age-of-the-3rs?uuid=0507a133-d1b2-11f1-9cb0-064da8edb92a&campaign=jbew20261027&source=jbe",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "c4970a8c3a2a",
-   "title": "Innovation in wild falcon species",
-   "employer": "University of Veterinary Medicine Vienna",
-   "country": "Austria",
-   "type": "PhD",
-   "deadline": "2026-12-01",
-   "posted": null,
-   "url": "https://www.linkedin.com/posts/gabriella-smith1723_phd-in-wild-raptor-innovation-is-open-for-ugcPost-7525918302590615552-StfZ/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAAA9ZM_sBzhe8H8Ov97oj6WlOP50jk60mbos",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "2b9cafb280a9",
-   "title": "Interdisciplinary Biosciences",
-   "employer": "Royal Veterinary College",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-01",
-   "posted": null,
-   "url": "https://www.lido-dtp.ac.uk/apply",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "965633c9fe3d",
    "title": "Examining Play Behaviour in Animals: An Evolutionary Perspective",
@@ -362,6 +306,21 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "b1824ef20cff",
+   "title": "PhD student in animal welfare and cognition - time perception in animals",
+   "employer": "",
+   "country": "Sweden",
+   "type": "PhD",
+   "deadline": "2026-12-14",
+   "posted": "2026-12-01",
+   "url": "https://www.applied-ethology.org/PhD_Sweden.html",
+   "source": "ISAE",
+   "source_url": "https://www.applied-ethology.org/",
+   "_details_v2": true,
+   "also_on": [],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "0f77938e38f5",
    "title": "Postdoc position to model the co-evolution of learning and social structure",
    "employer": "University of Exeter",
@@ -374,6 +333,21 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "ed6a1e635317",
+   "title": "Postdoctoral Position, Canada",
+   "employer": "",
+   "country": "Canada",
+   "type": "Postdoc",
+   "deadline": "2026-12-15",
+   "posted": "2026-12-01",
+   "url": "https://www.applied-ethology.org/Postdoc_Canada.html",
+   "source": "ISAE",
+   "source_url": "https://www.applied-ethology.org/",
+   "_details_v2": true,
+   "also_on": [],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "fb3de26e57a5",
@@ -546,6 +520,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "ee00fcae9130",
+   "title": "Assistant or Associate Professor of Wildlife Care and Rehabilitation (Remote)",
+   "employer": "",
+   "country": "",
+   "type": "Faculty",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=926&sort=",
+   "source": "Animal Behavior Society",
+   "source_url": "https://www.animalbehaviorsociety.org/",
+   "also_on": [],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "c77a4cbee6ee",
    "title": "Assistant Professor Biology",
    "employer": "",
@@ -644,6 +632,21 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "5085bf9d5cfa",
+   "title": "Chairperson-Management, USA",
+   "employer": "",
+   "country": "USA",
+   "type": "Postdoc",
+   "deadline": null,
+   "posted": "2026-12-01",
+   "url": "https://www.applied-ethology.org/Chairperson_USA.html",
+   "source": "ISAE",
+   "source_url": "https://www.applied-ethology.org/",
+   "_details_v2": true,
+   "also_on": [],
+   "first_seen": "2026-12-02"
+  },
+  {
    "id": "29409f9b40ea",
    "title": "Chorus Frog behavior and evolution: short-term lab and field technician at Florida State University",
    "employer": "",
@@ -684,6 +687,34 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "11dc178fb27c",
+   "title": "Food Science and Technology Internship_Meat Alternatives",
+   "employer": "ESPA",
+   "country": "",
+   "type": "Internship",
+   "deadline": null,
+   "posted": "2026-12-01",
+   "url": "https://animaladvocacycareers.org/job/food-science-and-technology-internship_meat-alternatives/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "1b3dd73e1fa1",
+   "title": "Food Science and Technology Internship_Vegan Cheese",
+   "employer": "ESPA",
+   "country": "",
+   "type": "Internship",
+   "deadline": null,
+   "posted": "2026-12-01",
+   "url": "https://animaladvocacycareers.org/job/food-science-and-technology-internship_vegan-cheese/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-02"
   },
   {
    "id": "903ca84bac7b",
@@ -1172,9 +1203,7 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [
-    "AWRN PhDs"
-   ],
+   "also_on": [],
    "first_seen": "2026-11-27"
   }
  ]

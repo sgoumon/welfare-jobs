@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T07:29+00:00",
+ "updated": "2026-12-02T07:30+00:00",
  "count": 0,
  "max_age_days": 30,
  "sources": [
   {
    "source": "UFAW",
-   "ok": false,
+   "ok": true,
    "count": 0,
    "url": "https://ufaw.org.uk/"
   },
