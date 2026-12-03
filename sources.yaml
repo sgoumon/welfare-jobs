@@ -270,7 +270,6 @@ sources:
     home: https://faunalytics.org/culture/
     employer: Faunalytics
     filter: role
-    trial: true
 
   - name: Animal Charity Evaluators
     kind: links
