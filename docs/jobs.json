@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T07:30+00:00",
- "count": 82,
+ "updated": "2026-12-03T07:35+00:00",
+ "count": 81,
  "max_age_days": 30,
  "sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": false,
-   "count": 30,
+   "ok": true,
+   "count": 31,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": false,
-   "count": 27,
+   "ok": true,
+   "count": 34,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -53,76 +53,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "965633c9fe3d",
-   "title": "Examining Play Behaviour in Animals: An Evolutionary Perspective",
-   "employer": "University of Bristol",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-02",
-   "posted": null,
-   "url": "https://bpb-eu-w2.wpmucdn.com/blogs.bristol.ac.uk/dist/f/373/files/2026/10/Project_3712.pdf",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "bd1a7702c23f",
-   "title": "How urban living shapes reproductive decisions and success in herring gulls",
-   "employer": "Swansea University",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-02",
-   "posted": null,
-   "url": "https://www.swbio.ac.uk/agriculture-environmental-projects/",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "7873456302ca",
-   "title": "Impact of Human Emotion Odour on Dog Behaviour, Cognition and Welfare",
-   "employer": "University of Bristol",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-02",
-   "posted": null,
-   "url": "https://bpb-eu-w2.wpmucdn.com/blogs.bristol.ac.uk/dist/f/373/files/2026/10/CASE-Project_3584.pdf",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "eab21c43036e",
-   "title": "Modelling animal perception of camouflaged prey using artificial observers",
-   "employer": "University of Bristol",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-02",
-   "posted": null,
-   "url": "https://bpb-eu-w2.wpmucdn.com/blogs.bristol.ac.uk/dist/f/373/files/2026/10/Project_3669.pdf",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "98a49738be04",
-   "title": "Research Manager: The Animal Welfare Evidence Centre",
-   "employer": "RSPCA",
-   "country": "Canada",
-   "type": "Other",
-   "deadline": "2026-12-02",
-   "posted": null,
-   "url": "https://jobs.rspca.org.uk/jobs/vacancy/research-manager-3559-london-hub/3577/description/",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "dcd85d62f06c",
    "title": "Research Assistant /Research Associate in Novel Proteins for Animal Feeds and Nutrition",
@@ -376,6 +306,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "1eb6815bc2fd",
+   "title": "Post-doctoral Research Assistant in Sustainable Livestock Health and Welfare",
+   "employer": "Keele University",
+   "country": "UK",
+   "type": "Postdoc",
+   "deadline": "2027-01-04",
+   "posted": null,
+   "url": "https://www.jobs.ac.uk/job/DTU215/post-doctoral-research-assistant-in-sustainable-livestock-health-and-welfare?uuid=d2858610-ed32-11f1-9cb0-064da8edb92a&campaign=jbew20261201&source=jbe",
+   "source": "AWRN jobs",
+   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
+   "also_on": [],
+   "first_seen": "2026-12-03"
   },
   {
    "id": "f4793d82bc2f",
@@ -1081,6 +1025,21 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "b3ff4dfca751",
+   "title": "Researcher, Remote",
+   "employer": "",
+   "country": "Remote",
+   "type": "Scientist / Officer",
+   "deadline": null,
+   "posted": "2026-12-02",
+   "url": "https://www.applied-ethology.org/Researcher_Remote.html",
+   "source": "ISAE",
+   "source_url": "https://www.applied-ethology.org/",
+   "_details_v2": true,
+   "also_on": [],
+   "first_seen": "2026-12-03"
+  },
+  {
    "id": "710ec79ac13f",
    "title": "Rooting motivation in fattening pigs",
    "employer": "Federal Office for Food Safety and Veterinary Affairs",
@@ -1135,6 +1094,35 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "2fb3eb4a5b91",
+   "title": "Shrimp Welfare Phenotyping Scientist",
+   "employer": "",
+   "country": "USA",
+   "type": "Scientist / Officer",
+   "deadline": null,
+   "posted": "2026-12-02",
+   "url": "https://www.applied-ethology.org/Scientist_USA.html",
+   "source": "ISAE",
+   "source_url": "https://www.applied-ethology.org/",
+   "_details_v2": true,
+   "also_on": [],
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "66e9b1e71bfd",
+   "title": "Shrimp Welfare Phenotyping Scientist",
+   "employer": "",
+   "country": "",
+   "type": "Scientist / Officer",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=927&sort=",
+   "source": "Animal Behavior Society",
+   "source_url": "https://www.animalbehaviorsociety.org/",
+   "also_on": [],
+   "first_seen": "2026-12-03"
   },
   {
    "id": "a76e18e3fa79",
@@ -1203,7 +1191,9 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
+   "also_on": [
+    "AWRN PhDs"
+   ],
    "first_seen": "2026-11-27"
   }
  ]
