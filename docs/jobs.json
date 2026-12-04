@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:35+00:00",
+ "updated": "2026-12-04T06:11+00:00",
  "count": 81,
  "max_age_days": 30,
  "sources": [
@@ -40,6 +40,12 @@
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
+   "source": "Faunalytics",
+   "ok": true,
+   "count": 0,
+   "url": "https://faunalytics.org/culture/"
+  },
+  {
    "source": "Welfare Footprint Institute",
    "ok": true,
    "count": 2,
@@ -53,20 +59,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "dcd85d62f06c",
-   "title": "Research Assistant /Research Associate in Novel Proteins for Animal Feeds and Nutrition",
-   "employer": "Newcastle University",
-   "country": "UK",
-   "type": "Postdoc",
-   "deadline": "2026-12-03",
-   "posted": null,
-   "url": "https://jobs.ncl.ac.uk/job/Newcastle-Research-Assistant-Research-Associate/1456730733/?utm_campaign=jobsacuk&utm_source=jobsacuk&applySourceOverride=Jobs.ac.uk",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "9ca119bbcdf0",
    "title": "Research Assistant: Swine Behaviour and Welfare",
@@ -1109,6 +1101,20 @@
    "_details_v2": true,
    "also_on": [],
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "7a1d19bb9989",
+   "title": "Shrimp Welfare Phenotyping Scientist",
+   "employer": "Genetics for Animal Welfare",
+   "country": "USA",
+   "type": "Scientist / Officer",
+   "deadline": null,
+   "posted": null,
+   "url": "https://docs.google.com/document/d/1U-ljJR0x8dmtPcoGFWc_x9mUlDHnxWSgHSOBen4CpfI/edit?tab=t.0#heading=h.ek9htir2i3eh",
+   "source": "AWRN jobs",
+   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
+   "also_on": [],
+   "first_seen": "2026-12-04"
   },
   {
    "id": "66e9b1e71bfd",
