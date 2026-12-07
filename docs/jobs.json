@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T06:07+00:00",
- "count": 83,
+ "updated": "2026-12-07T06:27+00:00",
+ "count": 81,
  "max_age_days": 30,
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "source": "MPI Animal Behavior",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "url": "https://www.ab.mpg.de/322153/job-offers"
   },
   {
@@ -59,20 +59,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "f2cb7f21d09a",
-   "title": "Maximizing use of fresh grass for dairy cows by combining grazing, zero-grazing, and multispecies swards",
-   "employer": "Aarhus University",
-   "country": "Denmark",
-   "type": "PhD",
-   "deadline": "2026-12-06",
-   "posted": null,
-   "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/maximizing-use-of-fresh-grass-for-dairy-cows-by-combining-grazing-zero-grazing-and-multispecies-swards",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "aa27b651e7ea",
    "title": "Animal welfare and cognition – time perception in animals",
@@ -915,20 +901,6 @@
    "url": "https://www.animalbehaviorsociety.org/web/news.php?view=916&sort=",
    "source": "Animal Behavior Society",
    "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "d73e45e05103",
-   "title": "Postdoctoral position (m/f/d) | Fluid-Mediated Collective Behaviour in Animals and Robots",
-   "employer": "Max Planck Institute of Animal Behavior",
-   "country": "Germany",
-   "type": "Postdoc",
-   "deadline": null,
-   "posted": "2026-11-20",
-   "url": "https://www.ab.mpg.de/1645769/job_full_offer_27104445",
-   "source": "MPI Animal Behavior",
-   "source_url": "https://www.ab.mpg.de/322153/job-offers",
    "also_on": [],
    "first_seen": "2026-11-26"
   },
