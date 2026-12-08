@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T06:27+00:00",
- "count": 81,
+ "updated": "2026-12-08T06:11+00:00",
+ "count": 79,
  "max_age_days": 30,
  "sources": [
   {
@@ -59,34 +59,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "aa27b651e7ea",
-   "title": "Animal welfare and cognition – time perception in animals",
-   "employer": "Swedish University of Agricultural Sciences",
-   "country": "Sweden",
-   "type": "PhD",
-   "deadline": "2026-12-07",
-   "posted": null,
-   "url": "https://www.slu.se/en/about-slu/work-at-slu/jobs-and-vacancies/doktorand3/",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "5501ea8aa81c",
-   "title": "Lecturer in Veterinary Medicine (Pathology)",
-   "employer": "South East Technological University",
-   "country": "Ireland",
-   "type": "Faculty",
-   "deadline": "2026-12-07",
-   "posted": null,
-   "url": "https://my.corehr.com/pls/esbsheseturecruit/erq_jobspec_version_4.display_form",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "cdb5b7aff96c",
    "title": "Integrating Machine Learning with One Health Frameworks to Quantify Disease Transmission Pathways between Wildlife and the Environment",
