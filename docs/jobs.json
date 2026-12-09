@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T06:11+00:00",
- "count": 79,
+ "updated": "2026-12-09T06:52+00:00",
+ "count": 80,
  "max_age_days": 30,
  "sources": [
   {
@@ -24,7 +24,7 @@
   {
    "source": "Animal Advocacy Careers",
    "ok": true,
-   "count": 2,
+   "count": 3,
    "url": "https://www.animaladvocacycareers.org/job-board"
   },
   {
@@ -59,48 +59,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "cdb5b7aff96c",
-   "title": "Integrating Machine Learning with One Health Frameworks to Quantify Disease Transmission Pathways between Wildlife and the Environment",
-   "employer": "University of Exeter",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-08",
-   "posted": null,
-   "url": "https://www.exeter.ac.uk/study/funding/award/?id=6013",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "253c9d0bfcfd",
-   "title": "Raman Spectroscopy for Early On-Farm Diagnosis of Nephrocalcinosis (Kidney Stone Disease) – The #1 Issue of Concern for Salmon and Trout Aquaculture",
-   "employer": "University of Exeter",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-08",
-   "posted": null,
-   "url": "https://www.exeter.ac.uk/study/funding/award/?id=6009",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "784d5d6a94a0",
-   "title": "The emotional basis of behaviour",
-   "employer": "University of Exeter",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-08",
-   "posted": null,
-   "url": "https://www.exeter.ac.uk/study/funding/award/?id=6021",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "54f15e4cfed2",
    "title": "AWRN Asia Regional Hub Network Manager",
@@ -170,6 +128,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "399ee78ffb87",
+   "title": "Large Animal Technician",
+   "employer": "University of Surrey",
+   "country": "UK",
+   "type": "Technician",
+   "deadline": "2026-12-13",
+   "posted": null,
+   "url": "https://jobs.surrey.ac.uk/Vacancy.aspx?ref=059526",
+   "source": "AWRN jobs",
+   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
+   "also_on": [],
+   "first_seen": "2026-12-09"
   },
   {
    "id": "b97b2d77b9a2",
@@ -244,6 +216,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "6d8f7606dd41",
+   "title": "Faculty Fellow in Animal Studies",
+   "employer": "New York University",
+   "country": "USA",
+   "type": "Faculty",
+   "deadline": "2027-01-03",
+   "posted": null,
+   "url": "https://apply.interfolio.com/198367",
+   "source": "AWRN jobs",
+   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
+   "also_on": [],
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "3ee2a80376ba",
    "title": "Lecturer in Zoology or Animal Science",
    "employer": "University of Leeds",
@@ -286,6 +272,20 @@
     "Welfare Footprint Institute"
    ],
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "b1a4527b07f0",
+   "title": "Animal Technician",
+   "employer": "University of Reading",
+   "country": "UK",
+   "type": "Technician",
+   "deadline": "2027-01-05",
+   "posted": null,
+   "url": "https://jobs.reading.ac.uk/ce1169li_webrecruitment/wrd/run/etrec179gf.open?WVID=9493791XsD&LANG=USA",
+   "source": "AWRN jobs",
+   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
+   "also_on": [],
+   "first_seen": "2026-12-09"
   },
   {
    "id": "42251547f047",
@@ -1157,6 +1157,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "bcf8a0f1d1f6",
+   "title": "Vietnamese Veterinary Nurse Intern",
+   "employer": "Animals Asia",
+   "country": "",
+   "type": "Internship",
+   "deadline": null,
+   "posted": "2026-12-08",
+   "url": "https://animaladvocacycareers.org/job/vietnamese-veterinary-nurse-intern/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-09"
   },
   {
    "id": "1aea403449a5",
