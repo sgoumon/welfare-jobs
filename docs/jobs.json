@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T06:52+00:00",
- "count": 80,
+ "updated": "2026-12-10T06:56+00:00",
+ "count": 81,
  "max_age_days": 30,
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "source": "MPI Animal Behavior",
    "ok": true,
-   "count": 3,
+   "count": 4,
    "url": "https://www.ab.mpg.de/322153/job-offers"
   },
   {
@@ -875,6 +875,20 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "37807c8ea6eb",
+   "title": "Postdoctoral position (m/f/d) | Evolution of sociality in nematode towers",
+   "employer": "Max Planck Institute of Animal Behavior",
+   "country": "Germany",
+   "type": "Postdoc",
+   "deadline": null,
+   "posted": "2026-12-07",
+   "url": "https://www.ab.mpg.de/1648120/job_full_offer_27127748",
+   "source": "MPI Animal Behavior",
+   "source_url": "https://www.ab.mpg.de/322153/job-offers",
+   "also_on": [],
+   "first_seen": "2026-12-10"
   },
   {
    "id": "1c9b0a205a70",
