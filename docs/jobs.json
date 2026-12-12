@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T06:48+00:00",
- "count": 81,
+ "updated": "2026-12-12T06:39+00:00",
+ "count": 78,
  "max_age_days": 30,
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "source": "MPI Animal Behavior",
    "ok": true,
-   "count": 4,
+   "count": 3,
    "url": "https://www.ab.mpg.de/322153/job-offers"
   },
   {
@@ -59,48 +59,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "54f15e4cfed2",
-   "title": "AWRN Asia Regional Hub Network Manager",
-   "employer": "Thammasat University",
-   "country": "Thailand",
-   "type": "Other",
-   "deadline": "2026-12-11",
-   "posted": null,
-   "url": "https://gfs.sci.tu.ac.th/?news=were-hiring-awrn-asia-regional-network-manager",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "8c9837462e0e",
-   "title": "Collective Behavior, Sensing and Intelligence",
-   "employer": "Max Planck Institute",
-   "country": "Germany",
-   "type": "PhD",
-   "deadline": "2026-12-11",
-   "posted": null,
-   "url": "https://imprs-qbee.mpg.de/133795/collective-behavior-sensing-and-intelligence",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "f5870f4657e0",
-   "title": "Neural Dynamics, Cognition and Spatial Decision-Making",
-   "employer": "Max Planck Institute",
-   "country": "Germany",
-   "type": "PhD",
-   "deadline": "2026-12-11",
-   "posted": null,
-   "url": "https://imprs-qbee.mpg.de/133891/neural-dynamics-cognition-and-spatial-decision-making",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "7ad55289586a",
    "title": "Head Curator, Invertebrates",
