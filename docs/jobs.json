@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T07:12+00:00",
- "count": 78,
+ "updated": "2026-12-14T07:12+00:00",
+ "count": 74,
  "max_age_days": 30,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -59,48 +59,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "7ad55289586a",
-   "title": "Head Curator, Invertebrates",
-   "employer": "Natural History Museum",
-   "country": "UK",
-   "type": "Other",
-   "deadline": "2026-12-13",
-   "posted": null,
-   "url": "https://jobs.nhm.ac.uk/Job/JobDetail?JobId=1035",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "952427b58ee2",
-   "title": "Intergroup communication and conflict in mountain gorillas",
-   "employer": "University of Bristol",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-13",
-   "posted": null,
-   "url": "https://www.findaphd.com/phds/project/funded-phd-intergroup-communication-and-conflict-in-mountain-gorillas-hlsuob26/?p200866",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "399ee78ffb87",
-   "title": "Large Animal Technician",
-   "employer": "University of Surrey",
-   "country": "UK",
-   "type": "Technician",
-   "deadline": "2026-12-13",
-   "posted": null,
-   "url": "https://jobs.surrey.ac.uk/Vacancy.aspx?ref=059526",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-12-09"
-  },
   {
    "id": "b97b2d77b9a2",
    "title": "How can gardens and urban greenspaces be managed to improve welfare of wild bird populations?",
@@ -605,20 +563,6 @@
    "deadline": null,
    "posted": null,
    "url": "https://www.animalbehaviorsociety.org/web/news.php?view=921&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "5263b38063e5",
-   "title": "Graduate position in plasticity (Hellmann Lab)",
-   "employer": "",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=906&sort=",
    "source": "Animal Behavior Society",
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
