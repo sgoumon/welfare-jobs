@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T07:12+00:00",
- "count": 0,
+ "updated": "2026-12-15T06:48+00:00",
+ "count": 1,
  "max_age_days": 30,
  "sources": [
   {
@@ -24,7 +24,7 @@
   {
    "source": "Wild Animal Initiative",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "url": "https://www.wildanimalinitiative.org/careers"
   },
   {
@@ -46,5 +46,20 @@
    "url": "https://www.eurogroupforanimals.org/who-we-are/jobs"
   }
  ],
- "jobs": []
+ "jobs": [
+  {
+   "id": "80d9164e43e9",
+   "title": "Executive Director",
+   "employer": "Wild Animal Initiative",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.wildanimalinitiative.org/careers/executive-director",
+   "source": "Wild Animal Initiative",
+   "source_url": "https://www.wildanimalinitiative.org/careers",
+   "also_on": [],
+   "first_seen": "2026-12-15"
+  }
+ ]
 }

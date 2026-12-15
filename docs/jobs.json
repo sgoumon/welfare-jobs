@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T07:12+00:00",
- "count": 74,
+ "updated": "2026-12-15T06:48+00:00",
+ "count": 70,
  "max_age_days": 30,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 19,
+   "count": 18,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -48,7 +48,7 @@
   {
    "source": "Welfare Footprint Institute",
    "ok": true,
-   "count": 2,
+   "count": 1,
    "url": "https://welfarefootprint.org/careers"
   },
   {
@@ -59,49 +59,6 @@
   }
  ],
  "jobs": [
-  {
-   "id": "b97b2d77b9a2",
-   "title": "How can gardens and urban greenspaces be managed to improve welfare of wild bird populations?",
-   "employer": "Liverpool John Moores University",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-14",
-   "posted": null,
-   "url": "https://www.ljmu.ac.uk/research/current-research-opportunities-find-a-phd",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "b1824ef20cff",
-   "title": "PhD student in animal welfare and cognition - time perception in animals",
-   "employer": "",
-   "country": "Sweden",
-   "type": "PhD",
-   "deadline": "2026-12-14",
-   "posted": "2026-12-01",
-   "url": "https://www.applied-ethology.org/PhD_Sweden.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "0f77938e38f5",
-   "title": "Postdoc position to model the co-evolution of learning and social structure",
-   "employer": "University of Exeter",
-   "country": "UK",
-   "type": "Postdoc",
-   "deadline": "2026-12-14",
-   "posted": null,
-   "url": "https://careers.exeter.ac.uk/vacancies/1982/postdoctoral-research-associate--fellow.html?HiddenApply=369a6a79-c5dc-4971-874b-eb0ab4f78c16&Source=hiddenreferral",
-   "source": "AWRN jobs",
-   "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
-   "first_seen": "2026-11-27"
-  },
   {
    "id": "ed6a1e635317",
    "title": "Postdoctoral Position, Canada",
@@ -394,20 +351,6 @@
    "deadline": null,
    "posted": null,
    "url": "https://www.animalbehaviorsociety.org/web/news.php?view=917&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "105c0c574c3f",
-   "title": "Assistant Professor-Behavioral Ecology",
-   "employer": "",
-   "country": "",
-   "type": "Faculty",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=907&sort=",
    "source": "Animal Behavior Society",
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
