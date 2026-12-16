@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T06:48+00:00",
- "count": 70,
+ "updated": "2026-12-16T05:50+00:00",
+ "count": 74,
  "max_age_days": 30,
  "sources": [
   {
@@ -18,13 +18,13 @@
   {
    "source": "AWRN PhDs",
    "ok": true,
-   "count": 36,
+   "count": 14,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
    "source": "Animal Advocacy Careers",
    "ok": true,
-   "count": 3,
+   "count": 5,
    "url": "https://www.animaladvocacycareers.org/job-board"
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 18,
+   "count": 19,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -60,21 +60,6 @@
  ],
  "jobs": [
   {
-   "id": "ed6a1e635317",
-   "title": "Postdoctoral Position, Canada",
-   "employer": "",
-   "country": "Canada",
-   "type": "Postdoc",
-   "deadline": "2026-12-15",
-   "posted": "2026-12-01",
-   "url": "https://www.applied-ethology.org/Postdoc_Canada.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "fb3de26e57a5",
    "title": "Assistant Professor in Animal Physiology",
    "employer": "University of Alberta",
@@ -87,6 +72,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "16575e2aad06",
+   "title": "Welfare under pressure – climate-driven stressors and the welfare of the common frog (Rana temporaria)",
+   "employer": "Liverpool John Moores University",
+   "country": "UK",
+   "type": "PhD",
+   "deadline": "2026-12-20",
+   "posted": null,
+   "url": "https://www.ljmu.ac.uk/research/current-research-opportunities-find-a-phd",
+   "source": "AWRN PhDs",
+   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
+   "also_on": [],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "0d9e64cf1d14",
@@ -231,6 +230,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "f5b7a400b8ac",
+   "title": "The role of play and early life environment on animal welfare",
+   "employer": "SRUC",
+   "country": "UK",
+   "type": "PhD",
+   "deadline": "2027-01-15",
+   "posted": null,
+   "url": "https://www.findaphd.com/phds/project/the-role-of-play-and-early-life-environment-on-animal-welfare/?p203671",
+   "source": "AWRN PhDs",
+   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
+   "also_on": [],
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "2ce3a7761985",
    "title": "Research Scientist on Pig Welfare",
    "employer": "Friedrich Loeffler Institute",
@@ -271,6 +284,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "927cd7abf2c0",
+   "title": "Animal Shelter Behavior Manager - Colorado",
+   "employer": "",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=929&sort=",
+   "source": "Animal Behavior Society",
+   "source_url": "https://www.animalbehaviorsociety.org/",
+   "also_on": [],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "b8302597f2fd",
@@ -426,6 +453,34 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-11-26"
+  },
+  {
+   "id": "40ff5b64042c",
+   "title": "Commercial Operations Analyst",
+   "employer": "Essential Impact",
+   "country": "",
+   "type": "Scientist / Officer",
+   "deadline": null,
+   "posted": "2026-12-15",
+   "url": "https://animaladvocacycareers.org/job/commercial-operations-analyst/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "1188e376228f",
+   "title": "Consumer Research Analyst",
+   "employer": "Essential Impact",
+   "country": "",
+   "type": "Scientist / Officer",
+   "deadline": null,
+   "posted": "2026-12-15",
+   "url": "https://animaladvocacycareers.org/job/consumer-research-analyst/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-16"
   },
   {
    "id": "39df5a03f74c",
