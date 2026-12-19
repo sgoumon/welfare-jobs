@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T05:51+00:00",
- "count": 77,
+ "updated": "2026-12-19T05:45+00:00",
+ "count": 78,
  "max_age_days": 30,
  "sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": true,
-   "count": 32,
+   "ok": false,
+   "count": 27,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": true,
-   "count": 14,
+   "ok": false,
+   "count": 13,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
@@ -54,7 +54,7 @@
   {
    "source": "FOUR PAWS",
    "ok": true,
-   "count": 5,
+   "count": 6,
    "url": "https://www.four-paws.org/about-us/jobs"
   }
  ],
@@ -707,6 +707,20 @@
    "first_seen": "2026-11-27"
   },
   {
+   "id": "5bb9f290b14c",
+   "title": "People Specialist",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/people-specialist-uk",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "4dd24c75cc3f",
    "title": "PhD in Cognition in Wild, Native Bees",
    "employer": "University of California",
@@ -1139,9 +1153,7 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [
-    "AWRN PhDs"
-   ],
+   "also_on": [],
    "first_seen": "2026-11-27"
   }
  ]
