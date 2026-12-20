@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:45+00:00",
+ "updated": "2026-12-20T05:45+00:00",
  "count": 78,
  "max_age_days": 30,
  "sources": [
@@ -53,7 +53,7 @@
   },
   {
    "source": "FOUR PAWS",
-   "ok": true,
+   "ok": false,
    "count": 6,
    "url": "https://www.four-paws.org/about-us/jobs"
   }
