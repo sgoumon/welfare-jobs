@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T05:45+00:00",
- "count": 78,
+ "updated": "2026-12-21T06:05+00:00",
+ "count": 76,
  "max_age_days": 30,
  "sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": false,
-   "count": 27,
+   "ok": true,
+   "count": 32,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": false,
-   "count": 13,
+   "ok": true,
+   "count": 14,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
@@ -30,13 +30,13 @@
   {
    "source": "MPI Animal Behavior",
    "ok": true,
-   "count": 3,
+   "count": 2,
    "url": "https://www.ab.mpg.de/322153/job-offers"
   },
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 20,
+   "count": 19,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -53,26 +53,12 @@
   },
   {
    "source": "FOUR PAWS",
-   "ok": false,
+   "ok": true,
    "count": 6,
    "url": "https://www.four-paws.org/about-us/jobs"
   }
  ],
  "jobs": [
-  {
-   "id": "16575e2aad06",
-   "title": "Welfare under pressure – climate-driven stressors and the welfare of the common frog (Rana temporaria)",
-   "employer": "Liverpool John Moores University",
-   "country": "UK",
-   "type": "PhD",
-   "deadline": "2026-12-20",
-   "posted": null,
-   "url": "https://www.ljmu.ac.uk/research/current-research-opportunities-find-a-phd",
-   "source": "AWRN PhDs",
-   "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
-   "also_on": [],
-   "first_seen": "2026-12-16"
-  },
   {
    "id": "0d9e64cf1d14",
    "title": "Animal Welfare Officer",
@@ -364,20 +350,6 @@
    "deadline": null,
    "posted": null,
    "url": "https://www.animalbehaviorsociety.org/web/news.php?view=925&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "5f4588f0bec9",
-   "title": "Assistant Professor of Avian Biology",
-   "employer": "",
-   "country": "",
-   "type": "Faculty",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=911&sort=",
    "source": "Animal Behavior Society",
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
@@ -1153,7 +1125,9 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
+   "also_on": [
+    "AWRN PhDs"
+   ],
    "first_seen": "2026-11-27"
   }
  ]
