@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T06:05+00:00",
- "count": 76,
+ "updated": "2026-12-22T05:57+00:00",
+ "count": 75,
  "max_age_days": 30,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 19,
+   "count": 17,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -54,7 +54,7 @@
   {
    "source": "FOUR PAWS",
    "ok": true,
-   "count": 6,
+   "count": 7,
    "url": "https://www.four-paws.org/about-us/jobs"
   }
  ],
@@ -469,20 +469,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "39df5a03f74c",
-   "title": "Director, Applied Behavior Research- Full Time, Remote Position",
-   "employer": "",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=913&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "b94aa62f4479",
    "title": "Executive Director",
    "employer": "Fair Fish",
@@ -693,6 +679,20 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "1a9ddc4fd899",
+   "title": "People Specialist (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/people-specialist-germany",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "4dd24c75cc3f",
    "title": "PhD in Cognition in Wild, Native Bees",
    "employer": "University of California",
@@ -855,20 +855,6 @@
    "deadline": null,
    "posted": null,
    "url": "https://www.animalbehaviorsociety.org/web/news.php?view=923&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "8be0b733cc63",
-   "title": "Research Associate in Insect Vibrational Communication",
-   "employer": "",
-   "country": "",
-   "type": "Postdoc",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=912&sort=",
    "source": "Animal Behavior Society",
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
