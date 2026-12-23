@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T05:57+00:00",
- "count": 75,
+ "updated": "2026-12-23T05:57+00:00",
+ "count": 79,
  "max_age_days": 30,
  "sources": [
   {
@@ -11,20 +11,20 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": true,
-   "count": 32,
+   "ok": false,
+   "count": 27,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": true,
-   "count": 14,
+   "ok": false,
+   "count": 12,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
    "source": "Animal Advocacy Careers",
    "ok": true,
-   "count": 5,
+   "count": 13,
    "url": "https://www.animaladvocacycareers.org/job-board"
   },
   {
@@ -53,7 +53,7 @@
   },
   {
    "source": "FOUR PAWS",
-   "ok": true,
+   "ok": false,
    "count": 7,
    "url": "https://www.four-paws.org/about-us/jobs"
   }
@@ -100,6 +100,48 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "d711d06794f8",
+   "title": "2027 Arlie Schardt Climate & Energy Fellow",
+   "employer": "Friends of the Earth",
+   "country": "",
+   "type": "Other",
+   "deadline": "2027-01-04",
+   "posted": "2026-12-22",
+   "url": "https://animaladvocacycareers.org/job/2027-arlie-schardt-climate-energy-fellow-2/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "fc69690a54bc",
+   "title": "2027 Arlie Schardt Economic Policy Fellow",
+   "employer": "Friends of the Earth",
+   "country": "",
+   "type": "Other",
+   "deadline": "2027-01-04",
+   "posted": "2026-12-22",
+   "url": "https://animaladvocacycareers.org/job/2027-arlie-schardt-economic-policy-fellow-2/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "f595f2e7766a",
+   "title": "2027 Arlie Schardt Public Affairs Fellow",
+   "employer": "Friends of the Earth",
+   "country": "",
+   "type": "Other",
+   "deadline": "2027-01-04",
+   "posted": "2026-12-22",
+   "url": "https://animaladvocacycareers.org/job/2027-arlie-schardt-public-affairs-fellow-2/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-23"
   },
   {
    "id": "1eb6815bc2fd",
@@ -200,6 +242,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
    "also_on": [],
    "first_seen": "2026-11-27"
+  },
+  {
+   "id": "23ad657dd098",
+   "title": "Research Assistant",
+   "employer": "Technical University of Dortmund",
+   "country": "",
+   "type": "Other",
+   "deadline": "2027-01-15",
+   "posted": "2026-12-22",
+   "url": "https://animaladvocacycareers.org/job/research-assistant-3/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-23"
   },
   {
    "id": "f5b7a400b8ac",
@@ -1111,9 +1167,7 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [
-    "AWRN PhDs"
-   ],
+   "also_on": [],
    "first_seen": "2026-11-27"
   }
  ]
