@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T05:57+00:00",
- "count": 79,
+ "updated": "2026-12-24T05:58+00:00",
+ "count": 77,
  "max_age_days": 30,
  "sources": [
   {
@@ -11,14 +11,14 @@
   },
   {
    "source": "AWRN jobs",
-   "ok": false,
-   "count": 27,
+   "ok": true,
+   "count": 32,
    "url": "https://awrn.co.uk/animal-welfare-jobs/"
   },
   {
    "source": "AWRN PhDs",
-   "ok": false,
-   "count": 12,
+   "ok": true,
+   "count": 14,
    "url": "https://awrn.co.uk/animal-welfare-phd-listing/"
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 17,
+   "count": 16,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -53,7 +53,7 @@
   },
   {
    "source": "FOUR PAWS",
-   "ok": false,
+   "ok": true,
    "count": 7,
    "url": "https://www.four-paws.org/about-us/jobs"
   }
@@ -721,20 +721,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "5bb9f290b14c",
-   "title": "People Specialist",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/people-specialist-uk",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-12-19"
-  },
-  {
    "id": "1a9ddc4fd899",
    "title": "People Specialist (m/f/d)",
    "employer": "FOUR PAWS",
@@ -1087,20 +1073,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "a76e18e3fa79",
-   "title": "Three NSCORE Postdoc Fellows at Columbia U in NYC",
-   "employer": "",
-   "country": "",
-   "type": "Postdoc",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=914&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "5c3e96e01439",
    "title": "Veterinarian",
    "employer": "Animals Asia",
@@ -1167,7 +1139,9 @@
    "url": "http://www.18aproductions.co.uk",
    "source": "AWRN jobs",
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
-   "also_on": [],
+   "also_on": [
+    "AWRN PhDs"
+   ],
    "first_seen": "2026-11-27"
   }
  ]
