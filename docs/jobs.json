@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T06:00+00:00",
- "count": 77,
+ "updated": "2026-12-26T05:49+00:00",
+ "count": 76,
  "max_age_days": 30,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -677,20 +677,6 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "1e125ca906c5",
-   "title": "MS and PhD positions in Ecology and Evolutionary Biology (EEB) at University of Tennessee, Knoxville",
-   "employer": "",
-   "country": "",
-   "type": "PhD",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=915&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "96e3656f322e",
