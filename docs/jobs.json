@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T05:49+00:00",
- "count": 76,
+ "updated": "2026-12-27T11:47+00:00",
+ "count": 66,
  "max_age_days": 30,
  "sources": [
   {
@@ -398,34 +398,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "c77a4cbee6ee",
-   "title": "Assistant Professor Biology",
-   "employer": "",
-   "country": "",
-   "type": "Faculty",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=925&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "7fc3d6d3de9d",
-   "title": "Assistant Professor, Psychology",
-   "employer": "",
-   "country": "",
-   "type": "Faculty",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=917&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "db9dcda03f95",
    "title": "Associate Veterinarian",
    "employer": "Tacugama Chimpanzee Sanctuary",
@@ -481,20 +453,6 @@
    "_details_v2": true,
    "also_on": [],
    "first_seen": "2026-12-02"
-  },
-  {
-   "id": "29409f9b40ea",
-   "title": "Chorus Frog behavior and evolution: short-term lab and field technician at Florida State University",
-   "employer": "",
-   "country": "",
-   "type": "Technician",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=919&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "40ff5b64042c",
@@ -567,34 +525,6 @@
    "first_seen": "2026-12-02"
   },
   {
-   "id": "903ca84bac7b",
-   "title": "Grad Positions in Urban Animal Cognition & Behavior",
-   "employer": "",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=922&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
-   "id": "49eefc6b1e11",
-   "title": "Grad Positions in Urban Animal Cognition & Behavior",
-   "employer": "",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=921&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "1322b7985793",
    "title": "Human-Animal Interactions",
    "employer": "Monash University",
@@ -607,20 +537,6 @@
    "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
    "also_on": [],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "dd871c6c9b9b",
-   "title": "Lab Manager - Tanner and Hemingway Labs at U. of Tennessee",
-   "employer": "",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=924&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "006cf281c525",
@@ -649,20 +565,6 @@
    "source_url": "https://www.four-paws.org/about-us/jobs",
    "also_on": [],
    "first_seen": "2026-12-01"
-  },
-  {
-   "id": "352766768dd3",
-   "title": "LSU Assistant Professor in Behavioral Ecology",
-   "employer": "",
-   "country": "",
-   "type": "Faculty",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=920&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "5247d85364b4",
@@ -749,20 +651,6 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "289553ec628d",
-   "title": "PhD positions: Integrative evolutionary biology of speciation",
-   "employer": "",
-   "country": "",
-   "type": "PhD",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=918&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "20452207773b",
    "title": "Post Doctoral Research Associate evaluating tradeoffs among farmer livelihoods in India",
    "employer": "Cornell University",
@@ -803,20 +691,6 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "3cad053f88f8",
-   "title": "Postdoc in Shaw lab, Cornell University",
-   "employer": "",
-   "country": "",
-   "type": "Postdoc",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=916&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "8b3229b966c2",
@@ -873,20 +747,6 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "f2b925277b2a",
-   "title": "Research Assistant | Hyena behavioral ecology | Mara Hyena Project | Maasai Mara, Kenya | 1 Year",
-   "employer": "",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=923&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-11-26"
   },
   {
    "id": "6e04bc3d9e89",
