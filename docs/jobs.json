@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T13:31+00:00",
- "count": 76,
+ "updated": "2026-12-30T12:49+00:00",
+ "count": 77,
  "max_age_days": 30,
  "sources": [
   {
@@ -24,7 +24,7 @@
   {
    "source": "Animal Advocacy Careers",
    "ok": true,
-   "count": 13,
+   "count": 10,
    "url": "https://www.animaladvocacycareers.org/job-board"
   },
   {
@@ -593,6 +593,20 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "a8f09e23d9b8",
+   "title": "Grantmaker, Animal Welfare Fund",
+   "employer": "Centre for Effective Altruism",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": "2026-12-29",
+   "url": "https://animaladvocacycareers.org/job/grantmaker-animal-welfare-fund/",
+   "source": "Animal Advocacy Careers",
+   "source_url": "https://www.animaladvocacycareers.org/job-board",
+   "also_on": [],
+   "first_seen": "2026-12-30"
   },
   {
    "id": "1322b7985793",
