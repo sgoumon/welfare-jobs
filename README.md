@@ -1,17 +1,14 @@
 # Animal Welfare Science – Job Board
 
-Part of the **Connect** pillar of the AWS Toolbox on sebastiengoumon.com.
-
 A GitHub Action runs every morning. It collects vacancies from the sources in `sources.yaml`, keeps only open ones, and writes `docs/jobs.json`. GitHub Pages serves `docs/index.html`, which is embedded in Google Sites.
 
-## Set-up (one time, about 15 minutes)
+## Set-up 
 
 1. **Create the repo.** On GitHub, create a new public repository `sgoumon/welfare-jobs` and upload every file from this folder, keeping the folder structure (`.github/workflows/`, `docs/`, `scripts/`).
    *Hidden folder tip:* `.github` starts with a dot, so your computer may hide it. If the upload misses it, use **Add file → Create new file** on GitHub, type `.github/workflows/update-jobs.yml` as the name, and paste the file's contents.
 2. **Allow the Action to save results.** Go to Settings → Actions → General → Workflow permissions, choose **Read and write permissions**, and click Save.
 3. **Turn on the website.** Go to Settings → Pages. Under Source, choose *Deploy from a branch*, then branch `main` and folder `/docs`, and click Save. After a minute your page is at `https://sgoumon.github.io/welfare-jobs/`.
 4. **First run.** Open the Actions tab, choose **Update job listings**, then **Run workflow**. After 1–3 minutes, refresh the page.
-5. **Embed in Google Sites.** Open the toolbox page and choose Insert → Embed → *By URL*. Paste `https://sgoumon.github.io/welfare-jobs/`, choose *Whole page*, then resize the box.
 
 ## Sources and the review step
 
