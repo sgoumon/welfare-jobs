@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T12:49+00:00",
- "count": 77,
+ "updated": "2026-12-31T13:05+00:00",
+ "count": 78,
  "max_age_days": 30,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 15,
+   "count": 16,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -691,6 +691,20 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "4296ba0bdb90",
+   "title": "Mara Hyena Project lab manager",
+   "employer": "",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=932&sort=",
+   "source": "Animal Behavior Society",
+   "source_url": "https://www.animalbehaviorsociety.org/",
+   "also_on": [],
+   "first_seen": "2026-12-31"
   },
   {
    "id": "8ad7ab1415ca",
