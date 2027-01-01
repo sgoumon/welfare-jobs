@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T13:05+00:00",
- "count": 78,
+ "updated": "2027-01-01T13:39+00:00",
+ "count": 70,
  "max_age_days": 30,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Animal Behavior Society",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "url": "https://www.animalbehaviorsociety.org/"
   },
   {
@@ -412,20 +412,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "7fc3d6d3de9d",
-   "title": "Assistant Professor, Psychology",
-   "employer": "",
-   "country": "",
-   "type": "Faculty",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=917&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-12-28"
-  },
-  {
    "id": "db9dcda03f95",
    "title": "Associate Veterinarian",
    "employer": "Tacugama Chimpanzee Sanctuary",
@@ -466,21 +452,6 @@
    "source_url": "https://awrn.co.uk/animal-welfare-phd-listing/",
    "also_on": [],
    "first_seen": "2026-12-29"
-  },
-  {
-   "id": "5085bf9d5cfa",
-   "title": "Chairperson-Management, USA",
-   "employer": "",
-   "country": "USA",
-   "type": "Postdoc",
-   "deadline": null,
-   "posted": "2026-12-01",
-   "url": "https://www.applied-ethology.org/Chairperson_USA.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-12-02"
   },
   {
    "id": "29409f9b40ea",
@@ -537,34 +508,6 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-12-29"
-  },
-  {
-   "id": "11dc178fb27c",
-   "title": "Food Science and Technology Internship_Meat Alternatives",
-   "employer": "ESPA",
-   "country": "",
-   "type": "Internship",
-   "deadline": null,
-   "posted": "2026-12-01",
-   "url": "https://animaladvocacycareers.org/job/food-science-and-technology-internship_meat-alternatives/",
-   "source": "Animal Advocacy Careers",
-   "source_url": "https://www.animaladvocacycareers.org/job-board",
-   "also_on": [],
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "1b3dd73e1fa1",
-   "title": "Food Science and Technology Internship_Vegan Cheese",
-   "employer": "ESPA",
-   "country": "",
-   "type": "Internship",
-   "deadline": null,
-   "posted": "2026-12-01",
-   "url": "https://animaladvocacycareers.org/job/food-science-and-technology-internship_vegan-cheese/",
-   "source": "Animal Advocacy Careers",
-   "source_url": "https://www.animaladvocacycareers.org/job-board",
-   "also_on": [],
-   "first_seen": "2026-12-02"
   },
   {
    "id": "903ca84bac7b",
@@ -635,34 +578,6 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-12-28"
-  },
-  {
-   "id": "006cf281c525",
-   "title": "Lobbying and Advocacy Senior Specialist (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-senior-specialist-berlin",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-12-01"
-  },
-  {
-   "id": "07824e1eda3f",
-   "title": "Lobbying and Advocacy Specialist (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Other",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-specialist-berlin",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-12-01"
   },
   {
    "id": "352766768dd3",
@@ -1002,20 +917,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "ef64b8a998be",
-   "title": "Senior Veterinarian (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Veterinary",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/senior-veterinarian-cambodia",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "8714f223c74e",
    "title": "Shrimp Affective Phenotyping Ethologist (and other positions)",
    "employer": "Animal Pain Research Institute",
@@ -1101,20 +1002,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "1b15f8e6f8ed",
-   "title": "Veterinarian (m/f/d)",
-   "employer": "FOUR PAWS",
-   "country": "",
-   "type": "Veterinary",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.four-paws.org/about-us/jobs/veterinarian-south-africa",
-   "source": "FOUR PAWS",
-   "source_url": "https://www.four-paws.org/about-us/jobs",
-   "also_on": [],
-   "first_seen": "2026-12-01"
-  },
-  {
    "id": "ca8ece1c405c",
    "title": "Veterinary nurse",
    "employer": "Animals Asia",
@@ -1145,7 +1032,7 @@
   {
    "id": "1aea403449a5",
    "title": "Web design Bristol",
-   "employer": "© 2026 University of Bristol. All rights reserved.",
+   "employer": "© 2027 University of Bristol. All rights reserved.",
    "country": "",
    "type": "Other",
    "deadline": null,
