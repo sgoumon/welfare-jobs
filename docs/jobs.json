@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T13:39+00:00",
- "count": 70,
+ "updated": "2027-01-02T12:12+00:00",
+ "count": 71,
  "max_age_days": 30,
  "sources": [
   {
@@ -24,7 +24,7 @@
   {
    "source": "Animal Advocacy Careers",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "url": "https://www.animaladvocacycareers.org/job-board"
   },
   {
@@ -384,20 +384,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "ee00fcae9130",
-   "title": "Assistant or Associate Professor of Wildlife Care and Rehabilitation (Remote)",
-   "employer": "",
-   "country": "",
-   "type": "Faculty",
-   "deadline": null,
-   "posted": null,
-   "url": "https://www.animalbehaviorsociety.org/web/news.php?view=926&sort=",
-   "source": "Animal Behavior Society",
-   "source_url": "https://www.animalbehaviorsociety.org/",
-   "also_on": [],
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "c77a4cbee6ee",
    "title": "Assistant Professor Biology",
    "employer": "",
@@ -578,6 +564,34 @@
    "source_url": "https://www.animalbehaviorsociety.org/",
    "also_on": [],
    "first_seen": "2026-12-28"
+  },
+  {
+   "id": "006cf281c525",
+   "title": "Lobbying and Advocacy Senior Specialist (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-senior-specialist-berlin",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2027-01-02"
+  },
+  {
+   "id": "07824e1eda3f",
+   "title": "Lobbying and Advocacy Specialist (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Other",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/lobbying-and-advocacy-specialist-berlin",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2027-01-02"
   },
   {
    "id": "352766768dd3",
@@ -874,21 +888,6 @@
    "first_seen": "2026-12-29"
   },
   {
-   "id": "b3ff4dfca751",
-   "title": "Researcher, Remote",
-   "employer": "",
-   "country": "Remote",
-   "type": "Scientist / Officer",
-   "deadline": null,
-   "posted": "2026-12-02",
-   "url": "https://www.applied-ethology.org/Researcher_Remote.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "710ec79ac13f",
    "title": "Rooting motivation in fattening pigs",
    "employer": "Federal Office for Food Safety and Veterinary Affairs",
@@ -917,6 +916,20 @@
    "first_seen": "2026-12-29"
   },
   {
+   "id": "ef64b8a998be",
+   "title": "Senior Veterinarian (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Veterinary",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/senior-veterinarian-cambodia",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2027-01-02"
+  },
+  {
    "id": "8714f223c74e",
    "title": "Shrimp Affective Phenotyping Ethologist (and other positions)",
    "employer": "Animal Pain Research Institute",
@@ -929,21 +942,6 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-12-29"
-  },
-  {
-   "id": "2fb3eb4a5b91",
-   "title": "Shrimp Welfare Phenotyping Scientist",
-   "employer": "",
-   "country": "USA",
-   "type": "Scientist / Officer",
-   "deadline": null,
-   "posted": "2026-12-02",
-   "url": "https://www.applied-ethology.org/Scientist_USA.html",
-   "source": "ISAE",
-   "source_url": "https://www.applied-ethology.org/",
-   "_details_v2": true,
-   "also_on": [],
-   "first_seen": "2026-12-03"
   },
   {
    "id": "7a1d19bb9989",
@@ -1000,6 +998,20 @@
    "source_url": "https://awrn.co.uk/animal-welfare-jobs/",
    "also_on": [],
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "1b15f8e6f8ed",
+   "title": "Veterinarian (m/f/d)",
+   "employer": "FOUR PAWS",
+   "country": "",
+   "type": "Veterinary",
+   "deadline": null,
+   "posted": null,
+   "url": "https://www.four-paws.org/about-us/jobs/veterinarian-south-africa",
+   "source": "FOUR PAWS",
+   "source_url": "https://www.four-paws.org/about-us/jobs",
+   "also_on": [],
+   "first_seen": "2027-01-02"
   },
   {
    "id": "ca8ece1c405c",
